@@ -7,7 +7,18 @@
         <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki/%F0%9F%90%A5-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5"> 🐥 주요 기능</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test">🛠️ 기술 스택</a> </li>
         <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki/%F0%9F%8F%9B%EF%B8%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">🏛️ 시스템 아키텍처</a> </li>
-    </ul>
+        <li><a>📃 문서</a></li>
+        <ul>
+        <li><a href="">WBS</a></li>
+        <li><a href="">요구사항명세서</a></li>
+        <li><a href="">DDD</a></li>
+        <li><a href="">논리모델링</a></li>
+        <li><a href="">화면설계서</a></li>
+        <li><a href="">테스트케이스</a></li>
+
+        </ul>
+        
+    
 
 
 
