@@ -15,20 +15,3 @@
         <li><a href="">논리모델링</a></li>
         <li><a href="">화면설계서</a></li>
         <li><a href="">테스트케이스</a></li>
-
-        </ul>
-        
-    
-
-
-
-
-<h1> 🤡 Test2 </h1>
-    <details>
-        <summary>
-            🤖 토글~
-        </summary>
-        <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">토글 tmp</a></li>
-        </ul>
-    </details>
