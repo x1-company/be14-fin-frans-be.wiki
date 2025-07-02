@@ -1,7 +1,7 @@
 <h1> 🐔 FRANS Wiki </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🏠 Home</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🍺 테스트2</a> </li>
+        <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki#x1-company-project"> 🏠 Home</a> </li>
+        <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki/%F0%9F%91%8F-%ED%8C%80-%EC%86%8C%EA%B0%9C"> 👏 팀 소개</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🪖 테스트3</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🐜 테스트4</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌚 테스트5</a> </li>
