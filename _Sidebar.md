@@ -10,7 +10,7 @@
         <li><a>📃 문서</a></li><br>
         <ul>
         <li><a href="">WBS</a></li><br>
-        <li><a href="">요구사항명세서</a></li><br>
+        <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki/%F0%9F%91%80-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">👀 요구사항 명세서</a></li><br>
         <li><a href="">DDD</a></li><br>
         <li><a href="">논리모델링</a></li><br>
         <li><a href="">화면설계서</a></li><br>
