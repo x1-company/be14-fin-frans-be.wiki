@@ -9,9 +9,9 @@
         <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki/%F0%9F%8F%9B%EF%B8%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">🏛️ 시스템 아키텍처</a> </li><br>
         <li><a>📃 문서</a></li>
         <ul>
-        <li><a href="">WBS</a></li>
-        <li><a href="">요구사항명세서</a></li>
-        <li><a href="">DDD</a></li>
-        <li><a href="">논리모델링</a></li>
-        <li><a href="">화면설계서</a></li>
-        <li><a href="">테스트케이스</a></li>
+        <li><a href="">WBS</a></li><br>
+        <li><a href="">요구사항명세서</a></li><br>
+        <li><a href="">DDD</a></li><br>
+        <li><a href="">논리모델링</a></li><br>
+        <li><a href="">화면설계서</a></li><br>
+        <li><a href="">테스트케이스</a></li><br>
