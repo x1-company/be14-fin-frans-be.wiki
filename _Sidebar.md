@@ -12,6 +12,6 @@
         <li><a href="">WBS</a></li><br>
         <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki/%F0%9F%91%80-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">👀 요구사항 명세서</a></li><br>
         <li><a href="">DDD</a></li><br>
-        <li><a href="">논리모델링</a></li><br>
+        <li><a href="https://github.com/x1-company/be14-fin-frans-be/wiki/%F0%9F%94%8D-%EB%85%BC%EB%A6%AC-%EB%AA%A8%EB%8D%B8%EB%A7%81">🔍 논리 모델링</a></li><br>
         <li><a href="">화면설계서</a></li><br>
         <li><a href="">테스트케이스</a></li><br>
